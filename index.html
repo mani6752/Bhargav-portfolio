@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Yanagandula Mani Bhargav - AI & Data Science Engineer portfolio" />
+    <title>Yanagandula Mani Bhargav | 3D Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Syne:wght@400;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="three-canvas" aria-hidden="true"></canvas>
+    <div class="page-sheen" aria-hidden="true"></div>
+    <div class="green-orb green-orb-main" aria-hidden="true"></div>
+    <div class="green-orb green-orb-contact" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="logo" href="#home">~/bhargav.dev</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-panel" id="primary-navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">🌙</button>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section container" data-animate-section>
+        <div class="hero-copy glass panel">
+          <p class="eyebrow">// available for opportunities</p>
+          <h1 class="hero-title">
+            Yanagandula
+            <span>Mani Bhargav</span>
+          </h1>
+          <p class="subtitle typewriter" id="subtitle-rotator">AI Engineer</p>
+          <p class="lead">B.Tech CSE student at DSU Trichy · CGPA 8.0 · Passionate about ML, AR Development and Cybersecurity.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+          <div class="hero-status status-bar" aria-label="Current status">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to work</span>
+            <span>B.Tech CSE</span>
+            <span>Telangana, India</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>C</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-shell" id="profile-shell" aria-label="Rotating profile card">
+            <div class="profile-card">
+              <div class="profile-card-inner">
+                <div class="profile-face profile-front glass">
+                  <div class="profile-image-frame">
+                    <img src="assets/profile.jpg" alt="Yanagandula Mani Bhargav" />
+                  </div>
+                  <div class="profile-card-copy">
+                    <p class="profile-kicker">AI &amp; Data Science Engineer</p>
+                    <h2>Yanagandula Mani Bhargav</h2>
+                    <p>Building intelligent, immersive, and secure digital experiences.</p>
+                  </div>
+                </div>
+                <div class="profile-face profile-back glass">
+                  <p class="profile-kicker">Key Stats</p>
+                  <div class="stats-grid">
+                    <div><span>CGPA</span><strong>8.0</strong></div>
+                    <div><span>University</span><strong>DSU Trichy</strong></div>
+                    <div><span>Role</span><strong>AI Engineer</strong></div>
+                    <div><span>Status</span><strong>Open to Opportunities</strong></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="about" data-animate-section>
+        <div class="section-heading">
+          <p class="section-index">01</p>
+          <h2>About</h2>
+        </div>        <article class="glass panel objective-card reveal-card" style="margin-bottom: 22px;">
+          <h3 style="margin: 0 0 12px; color: var(--accent);">Objective</h3>
+          <p style="margin: 0; color: var(--muted); line-height: 1.8;">
+            Seeking an opportunity to utilize my skills in programming, machine learning, and data analytics to solve real-world problems and grow as a competent AI &amp; Data Science professional.
+          </p>
+        </article>        <div class="about-grid">
+          <article class="glass panel about-copy reveal-card">
+            <p>
+              I’m Yanagandula Mani Bhargav, a B.Tech CSE student at Dhanalakshmi Srinivasan University, Trichy. I build with a strong focus on AI, data-driven systems, immersive AR experiences, and defensive security.
+            </p>
+            <pre class="code-block" aria-label="Developer profile code">const bhargav = {
+  degree: "B.Tech CSE",
+  university: "DSU Trichy",
+  cgpa: 8.0,
+  skills: ["ML", "Data Analytics", "AR"],
+  languages: ["Python", "Java", "C"],
+  email: "maniyanagandula@gmail.com",
+  phone: "+91 9392958698",
+  status: "Open to Opportunities"
+}</pre>
+          </article>
+
+          <article class="glass panel about-skills reveal-card">
+            <h3>Focus Areas</h3>
+            <div style="display: grid; gap: 16px;">
+              <div>
+                <p style="margin: 0 0 10px; color: var(--accent); font-size: 0.9rem;">Technologies</p>
+                <div class="tag-cloud">
+                  <span>Machine Learning</span>
+                  <span>Data Analytics</span>
+                  <span>AR Development</span>
+                  <span>Cybersecurity</span>
+                  <span>MongoDB</span>
+                </div>
+              </div>
+              <div>
+                <p style="margin: 0 0 10px; color: var(--accent); font-size: 0.9rem;">Strengths</p>
+                <div class="tag-cloud">
+                  <span>Self-Motivated</span>
+                  <span>Communication</span>
+                  <span>Positive Attitude</span>
+                  <span>Team Player</span>
+                  <span>Open to Learning</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="skills" data-animate-section>
+        <div class="section-heading">
+          <p class="section-index">02</p>
+          <h2>Skills</h2>
+        </div>
+        <div class="skills-layout">
+          <article class="glass panel skill-group reveal-card">
+            <h3>Languages &amp; Software</h3>
+            <div class="flip-grid">
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Python</div>
+                  <div class="skill-face skill-back">Automation, data science, and ML prototypes.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Java</div>
+                  <div class="skill-face skill-back">OOP design and application logic.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">C</div>
+                  <div class="skill-face skill-back">Systems thinking and low-level fundamentals.</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass panel skill-group reveal-card">
+            <h3>Domains</h3>
+            <div class="flip-grid">
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Machine Learning</div>
+                  <div class="skill-face skill-back">Pattern discovery and predictive modeling.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Data Analytics</div>
+                  <div class="skill-face skill-back">Turning datasets into decisions.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">AR Development</div>
+                  <div class="skill-face skill-back">Spatial overlays and interactive guidance.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Cybersecurity</div>
+                  <div class="skill-face skill-back">Threat modeling and ethical testing.</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass panel skill-group reveal-card">
+            <h3>Tools</h3>
+            <div class="flip-grid">
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">MongoDB</div>
+                  <div class="skill-face skill-back">Flexible document-based storage.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Kali Linux</div>
+                  <div class="skill-face skill-back">Security testing and lab workflows.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">VirtualBox</div>
+                  <div class="skill-face skill-back">Safe isolated lab environments.</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass panel skill-group reveal-card">
+            <h3>Soft Skills &amp; Strengths</h3>
+            <div class="flip-grid">
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Communication</div>
+                  <div class="skill-face skill-back">Clear collaboration and presentation.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Self-Motivated</div>
+                  <div class="skill-face skill-back">Independent progress and consistency.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Team Player</div>
+                  <div class="skill-face skill-back">Reliable coordination in shared goals.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Hardworking</div>
+                  <div class="skill-face skill-back">Dedicated and diligent approach to tasks.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Positive Attitude</div>
+                  <div class="skill-face skill-back">Constructive mindset in challenges.</div>
+                </div>
+              </div>
+              <div class="skill-flip" tabindex="0">
+                <div class="skill-flip-inner">
+                  <div class="skill-face skill-front">Open to Learning</div>
+                  <div class="skill-face skill-back">Adaptive and eager to grow professionally.</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="projects" data-animate-section>
+        <div class="section-heading">
+          <p class="section-index">03</p>
+          <h2>Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="glass panel project-card project-card-green reveal-card">
+            <p class="project-number">// 01</p>
+            <h3>AR Navigation</h3>
+            <p>Developed an AR-based navigation solution overlaying real-time directional guidance onto the physical environment using GPS, sensors, and computer vision.</p>
+            <div class="tag-cloud compact">
+              <span>AR</span>
+              <span>GPS</span>
+              <span>CV</span>
+              <span>Sensors</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-btn" href="https://github.com/yourusername/ar-navigation" target="_blank" rel="noopener noreferrer"><span>GitHub</span><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.17 19.5c.5.1.68-.22.68-.48v-1.7c-2.76.6-3.34-1.18-3.34-1.18-.45-1.17-1.1-1.48-1.1-1.48-.9-.62.06-.61.06-.61 1 .07 1.53 1.03 1.53 1.03.88 1.5 2.3 1.07 2.86.82.09-.65.35-1.07.63-1.32-2.2-.25-4.5-1.1-4.5-4.92 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.9-1.29 2.74-1.02 2.74-1.02.56 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.83-2.3 4.67-4.5 4.92.36.31.67.92.67 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></a>
+              <a class="project-btn" href="https://youtube.com/watch?v=your-video-id" target="_blank" rel="noopener noreferrer"><span>Watch Demo</span><svg class="btn-icon btn-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a>
+            </div>
+          </article>
+
+          <article class="glass panel project-card project-card-warning reveal-card">
+            <p class="project-number">// 02</p>
+            <h3>DVWA Security Lab</h3>
+            <p class="project-tagline">I Hacked a Website — Legally</p>
+            <p>Built a personal ethical hacking lab on Kali Linux using DVWA. Performed SQL Injection, XSS, CSRF, Brute Force attacks in a safe isolated environment.</p>
+            <div class="tag-cloud compact">
+              <span>Kali Linux</span>
+              <span>DVWA</span>
+              <span>XSS</span>
+              <span>SQL Injection</span>
+              <span>VirtualBox</span>
+            </div>
+            <div class="project-actions">
+              <a class="project-btn" href="https://github.com/yourusername/dvwa-lab" target="_blank" rel="noopener noreferrer"><span>GitHub</span><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.17 19.5c.5.1.68-.22.68-.48v-1.7c-2.76.6-3.34-1.18-3.34-1.18-.45-1.17-1.1-1.48-1.1-1.48-.9-.62.06-.61.06-.61 1 .07 1.53 1.03 1.53 1.03.88 1.5 2.3 1.07 2.86.82.09-.65.35-1.07.63-1.32-2.2-.25-4.5-1.1-4.5-4.92 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.9-1.29 2.74-1.02 2.74-1.02.56 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.83-2.3 4.67-4.5 4.92.36.31.67.92.67 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></a>
+              <a class="project-btn" href="https://youtube.com/watch?v=your-video-id" target="_blank" rel="noopener noreferrer"><span>Watch Demo</span><svg class="btn-icon btn-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a>
+            </div>
+          </article>
+
+          <article class="glass panel project-card project-card-dimmed reveal-card">
+            <p class="project-number">// 03</p>
+            <h3>Coming Soon</h3>
+            <p class="terminal-line"><span class="cursor">&gt; next_project initializing...</span></p>
+            <div class="tag-cloud compact">
+              <span>Research</span>
+              <span>Build</span>
+              <span>Ship</span>
+            </div>
+            <div class="project-actions">
+              <button class="project-btn project-btn-disabled" disabled><span>GitHub</span><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.17 19.5c.5.1.68-.22.68-.48v-1.7c-2.76.6-3.34-1.18-3.34-1.18-.45-1.17-1.1-1.48-1.1-1.48-.9-.62.06-.61.06-.61 1 .07 1.53 1.03 1.53 1.03.88 1.5 2.3 1.07 2.86.82.09-.65.35-1.07.63-1.32-2.2-.25-4.5-1.1-4.5-4.92 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.9-1.29 2.74-1.02 2.74-1.02.56 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.83-2.3 4.67-4.5 4.92.36.31.67.92.67 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></button>
+              <button class="project-btn project-btn-disabled" disabled><span>Watch Demo</span><svg class="btn-icon btn-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="experience" data-animate-section>
+        <div class="section-heading">
+          <p class="section-index">04</p>
+          <h2>Education</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item glass panel reveal-card">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date">June 2023 – July 2027</p>
+            <h3>B.Tech Computer Science &amp; Engineering</h3>
+            <p><strong>Dhanalakshmi Srinivasan University</strong>, Trichy</p>
+            <p>Aggregate: 8.0 CGPA</p>
+          </article>
+          <article class="timeline-item glass panel reveal-card">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date">June 2021 – March 2023</p>
+            <h3>Intermediate MPC</h3>
+            <p><strong>Krishnaveni College</strong>, Khammam</p>
+            <p>Mathematics, Physics, Chemistry – Aggregate: 95%</p>
+          </article>
+          <article class="timeline-item glass panel reveal-card">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-date">June 2020 – March 2021</p>
+            <h3>SSC</h3>
+            <p><strong>Triveni School</strong>, Khammam</p>
+            <p>Aggregate: 10 GPA</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="achievements" data-animate-section>
+        <div class="section-heading">
+          <p class="section-index">05</p>
+          <h2>Achievements</h2>
+        </div>
+        <div class="achievement-grid">
+          <article class="glass panel badge-card reveal-card">
+            <div class="badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.4 4.8L19 8l-3.5 3.4.8 4.8L12 14.9 7.7 16.2l.8-4.8L5 8l4.6-1.2L12 2Zm0 11.4 1.5.5-.3-1.6 1.2-1.2-1.6-.2L12 9.4l-.8 1.5-1.6.2 1.2 1.2-.3 1.6L12 13.4Z"/></svg>
+            </div>
+            <h3>MongoDB Skill Certification</h3>
+            <p>Validated practical database fundamentals and document modeling skills.</p>
+          </article>
+          <article class="glass panel badge-card reveal-card">
+            <div class="badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 2h12v3h2v6a5 5 0 0 1-4 4.9V18h2v2H6v-2h2v-2.1A5 5 0 0 1 4 11V5h2V2Zm0 3v6a3 3 0 0 0 6 0V5H6Zm12 0h-4v6a3 3 0 0 0 4-3V5Z"/></svg>
+            </div>
+            <h3>Application Development Course Completion</h3>
+            <p>Completed structured application development training with hands-on delivery.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container contact-section" id="contact" data-animate-section>
+        <div class="section-heading">
+          <p class="section-index">06</p>
+          <h2>Contact</h2>
+        </div>
+        <div class="contact-grid">
+          <article class="glass panel contact-copy reveal-card">
+            <h3>Let's Connect</h3>
+            <p>
+              If you have an opening, a collaboration idea, or a technical challenge that needs focused execution, I’m open to the conversation.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:maniyanagandula@gmail.com">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.4l8 5.2 8-5.2V7H4Zm16 10V10.2l-7.4 4.8a1 1 0 0 1-1.2 0L4 10.2V17h16Z"/></svg>
+                </span>
+                <span class="contact-text">maniyanagandula@gmail.com</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="tel:+919392958698">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.7 15.7 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.5.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 6a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.2.2 2.4.57 3.5a1 1 0 0 1-.25 1l-2.22 2.3Z"/></svg>
+                </span>
+                <span class="contact-text">+91 9392958698</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a href="https://linkedin.com/in/yanagandula-mani-bhargav" target="_blank" rel="noreferrer">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M6.5 8.5V20h-4V8.5h4ZM4.5 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM20 20h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V20h-4V8.5h3.8V10h.1c.5-.9 1.7-1.9 3.6-1.9 3.9 0 4.6 2.6 4.6 6V20Z"/></svg>
+                </span>
+                <span class="contact-text">linkedin.com/in/yanagandula-mani-bhargav</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass panel contact-form-wrap reveal-card">
+            <form class="contact-form" id="contact-form" novalidate>
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="6" required></textarea>
+              </label>
+              <button class="btn btn-primary submit-btn" type="submit">
+                <span class="btn-label">Send Message</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <p class="footer-header">Personal Details</p>
+            <p>DOB: 17/01/2006</p>
+            <p>Pin: 507003, Telangana, India</p>
+          </div>
+          <div class="footer-center">
+            <p>© 2026 Yanagandula Mani Bhargav</p>
+            <p style="font-size: 0.9rem; color: var(--muted);">Built with passion using HTML, CSS, JavaScript &amp; Three.js</p>
+          </div>
+          <div class="footer-socials" aria-label="Social links">
+          <a href="https://github.com/mani6752" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.17 19.5c.5.1.68-.22.68-.48v-1.7c-2.76.6-3.34-1.18-3.34-1.18-.45-1.17-1.1-1.48-1.1-1.48-.9-.62.06-.61.06-.61 1 .07 1.53 1.03 1.53 1.03.88 1.5 2.3 1.07 2.86.82.09-.65.35-1.07.63-1.32-2.2-.25-4.5-1.1-4.5-4.92 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.9-1.29 2.74-1.02 2.74-1.02.56 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.83-2.3 4.67-4.5 4.92.36.31.67.92.67 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/yanagandula-mani-bhargav" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5V20h-4V8.5h4ZM4.5 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM20 20h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V20h-4V8.5h3.8V10h.1c.5-.9 1.7-1.9 3.6-1.9 3.9 0 4.6 2.6 4.6 6V20Z"/></svg>
+          </a>
+          <a href="mailto:maniyanagandula@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.4l8 5.2 8-5.2V7H4Zm16 10V10.2l-7.4 4.8a1 1 0 0 1-1.2 0L4 10.2V17h16Z"/></svg>
+          </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
